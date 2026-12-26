@@ -1,0 +1,24 @@
+
+TASK 01: SPECIFY LOGIC
+DIGITAL CONTROLLER
+
+Boolean Expression:
+out = NOT(reset) AND enable AND input_a AND input_b
+
+Design Decisions:
+1. Output is registered.
+2. Output updates on the rising edge of clk.
+3. Reset is synchronous and active-high.
+4. Reset has the highest priority.
+5. Output is zero when enable is zero.
+6. All inputs are 1-bit signals.
+
+Assumptions:
+1. Clock period is 10 ns in simulation.
+2. Inputs are stable before the rising clock edge.
+3. Output is unknown until the first rising edge.
+
+Limitations:
+1. Missing input detection is not implemented.
+2. Missing rows and header columns are not checked.
+3. Gate delays and reset timing are not tested.
